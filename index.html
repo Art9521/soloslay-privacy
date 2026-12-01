@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOLO SLAY — политика конфиденциальности</title>
+<meta name="description" content="Политика конфиденциальности игры SOLO SLAY: без сети, без аккаунта, кадры камеры не покидают устройство.">
+<style>
+  :root {
+    --void: #0B0D10;
+    --stone: #15161A;
+    --bone: #E8E0D2;
+    --muted: #A79C8A;
+    --copper: #C08A4A;
+    --gold: #E2C696;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: radial-gradient(1200px 600px at 50% -10%, #1A1714 0%, var(--void) 60%) var(--void);
+    color: var(--bone);
+    font: 17px/1.65 "Georgia", "Times New Roman", serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 56px 24px 96px; }
+  .brand {
+    font-size: 13px; letter-spacing: .28em; text-transform: uppercase;
+    color: var(--copper); margin-bottom: 28px;
+  }
+  h1 { font-size: 40px; line-height: 1.15; margin: 0 0 8px; font-weight: 500; color: var(--gold); }
+  .meta { color: var(--muted); font-size: 15px; margin-bottom: 40px; }
+  h2 {
+    font-size: 22px; margin: 44px 0 12px; font-weight: 500; color: var(--gold);
+    border-top: 1px solid rgba(192,138,74,.22); padding-top: 24px;
+  }
+  p, li { color: var(--bone); }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  a { color: var(--copper); }
+  code {
+    font-family: ui-monospace, "Cascadia Mono", monospace; font-size: 15px;
+    background: rgba(232,224,210,.07); padding: 1px 6px; border-radius: 4px;
+  }
+  .card {
+    background: rgba(232,224,210,.04); border: 1px solid rgba(192,138,74,.22);
+    border-radius: 14px; padding: 22px 24px; margin: 28px 0;
+  }
+  .lang { margin: 64px 0 0; }
+  footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
+  @media (max-width: 520px) {
+    h1 { font-size: 30px; }
+    body { font-size: 16px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">SOLO SLAY</div>
+  <h1>Политика конфиденциальности</h1>
+  <p class="meta">Дата вступления в силу: <!-- FILL: date --> &nbsp;·&nbsp; Контакт: <!-- FILL: email --></p>
+
+  <div class="card">
+    <strong>Коротко.</strong> Игра работает без сети и без аккаунта. Данные не передаются никуда,
+    рекламы и аналитики нет.
+  </div>
+
+  <h2>Какие данные использует приложение</h2>
+  <p>
+    <strong>Камера.</strong> Во время тренировки приложение включает фронтальную камеру, чтобы считать
+    повторы по положению тела. Кадры обрабатываются на устройстве в памяти и не сохраняются,
+    не отправляются и не попадают в журналы.
+  </p>
+  <p>
+    <strong>Прогресс.</strong> День кампании, закрытые ступени, журнал тренировок, достижения,
+    косметика и настройки хранятся в приватной папке приложения на телефоне. Это единственное место,
+    где лежит прогресс.
+  </p>
+  <p>
+    <strong>Разрешения.</strong> <code>CAMERA</code> для счёта повторов; <code>WAKE_LOCK</code> и
+    <code>FOREGROUND_SERVICE</code>, чтобы экран не гас во время подхода;
+    <code>RECEIVE_BOOT_COMPLETED</code> для напоминания после перезагрузки.
+  </p>
+
+  <h2>Чего приложение не делает</h2>
+  <ul>
+    <li>Не имеет доступа к интернету: в сборке нет разрешения <code>INTERNET</code>.</li>
+    <li>Не собирает аналитику, отчёты о падениях и рекламные идентификаторы.</li>
+    <li>Не требует аккаунта и не синхронизирует данные между устройствами.</li>
+    <li>Не читает контакты, файлы, местоположение и микрофон.</li>
+    <li>Не содержит рекламных SDK.</li>
+  </ul>
+
+  <h2>Резервные копии</h2>
+  <p>
+    Системное резервное копирование отключено (<code>android:allowBackup="false"</code>), поэтому
+    прогресс не попадает в облако Google.
+  </p>
+
+  <h2>Удаление данных</h2>
+  <p>
+    Все данные хранятся локально и удаляются вместе с приложением: удаление SOLO SLAY стирает
+    кампанию, журнал зала, достижения, косметику и настройки. Отдельного запроса не требуется, потому
+    что на серверах ничего нет.
+  </p>
+
+  <h2>Изменения</h2>
+  <p>
+    Если в будущих версиях появится сеть или аккаунт, политика будет обновлена до выпуска такой
+    версии, а раздел Data safety в карточке магазина изменится.
+  </p>
+
+  <h2 class="lang" id="en">Privacy policy (English)</h2>
+  <p class="meta">Effective date: <!-- FILL: date --> &nbsp;·&nbsp; Contact: <!-- FILL: email --></p>
+
+  <div class="card">
+    <strong>In short.</strong> The game works offline and without an account. No data is sent
+    anywhere, and there is no advertising or analytics.
+  </div>
+
+  <h2>What the app uses</h2>
+  <p>
+    <strong>Camera.</strong> During a workout the app turns on the front camera to count reps from the
+    body pose. Frames are processed on the device in memory; they are not stored, sent or logged.
+  </p>
+  <p>
+    <strong>Progress.</strong> Campaign day, cleared steps, workout journal, achievements, cosmetics
+    and settings live in the app's private folder on the phone. That is the only place progress exists.
+  </p>
+
+  <h2>What the app does not do</h2>
+  <ul>
+    <li>It has no internet access: the build has no <code>INTERNET</code> permission.</li>
+    <li>It collects no analytics, crash reports or advertising identifiers.</li>
+    <li>It needs no account and does not sync between devices.</li>
+    <li>It does not read contacts, files, location or the microphone.</li>
+    <li>It contains no advertising SDKs.</li>
+  </ul>
+
+  <h2>Data deletion</h2>
+  <p>
+    All data is local and is removed with the app: uninstalling SOLO SLAY deletes the campaign, gym
+    journal, achievements, cosmetics and settings. There is nothing on a server to delete separately.
+  </p>
+
+  <footer>
+    SOLO SLAY &nbsp;·&nbsp; страница политики конфиденциальности для карточки Google Play.
+  </footer>
+</main>
+</body>
+</html>
